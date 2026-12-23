@@ -1,6 +1,109 @@
 {
-  "total_draws": 136,
+  "total_draws": 137,
   "draws": [
+    {
+      "id": "93bc1dac-a570-4e8c-9dd7-0264968fed82",
+      "number": 1020,
+      "date_time": "2026-12-22T18:30:00Z",
+      "main_numbers": [
+        3,
+        17,
+        19,
+        34,
+        43
+      ],
+      "euro_numbers": [
+        9,
+        12
+      ],
+      "prize_classes": [
+        {
+          "code": "GV1",
+          "name": "Genoa win class 1",
+          "amount_cents": 0,
+          "currency": "EUR",
+          "winners": 0
+        },
+        {
+          "code": "GV2",
+          "name": "Genoa win class 2",
+          "amount_cents": 19038060,
+          "currency": "EUR",
+          "winners": 0
+        },
+        {
+          "code": "GV3",
+          "name": "Genoa win class 3",
+          "amount_cents": 7668980,
+          "currency": "EUR",
+          "winners": 0
+        },
+        {
+          "code": "GV4",
+          "name": "Genoa win class 4",
+          "amount_cents": 737900,
+          "currency": "EUR",
+          "winners": 1
+        },
+        {
+          "code": "GV5",
+          "name": "Genoa win class 5",
+          "amount_cents": 27290,
+          "currency": "EUR",
+          "winners": 5
+        },
+        {
+          "code": "GV6",
+          "name": "Genoa win class 6",
+          "amount_cents": 18680,
+          "currency": "EUR",
+          "winners": 20
+        },
+        {
+          "code": "GV7",
+          "name": "Genoa win class 7",
+          "amount_cents": 8820,
+          "currency": "EUR",
+          "winners": 12
+        },
+        {
+          "code": "GV8",
+          "name": "Genoa win class 8",
+          "amount_cents": 3050,
+          "currency": "EUR",
+          "winners": 121
+        },
+        {
+          "code": "GV9",
+          "name": "Genoa win class 9",
+          "amount_cents": 1900,
+          "currency": "EUR",
+          "winners": 240
+        },
+        {
+          "code": "GV10",
+          "name": "Genoa win class 10",
+          "amount_cents": 1510,
+          "currency": "EUR",
+          "winners": 499
+        },
+        {
+          "code": "GV11",
+          "name": "Genoa win class 11",
+          "amount_cents": 1510,
+          "currency": "EUR",
+          "winners": 676
+        },
+        {
+          "code": "GV12",
+          "name": "Genoa win class 12",
+          "amount_cents": 990,
+          "currency": "EUR",
+          "winners": 2735
+        }
+      ],
+      "info": "Sellel loosimisel jackpot'i välja ei loositud. 5+1 võidutasandil oli 10 võitjat, võidupiletid osteti Hollandist (1), Horvaatiast (1), Saksamaalt (4), Lätist (1), Rootsist (1), Kreekast (1) ja Soomest (1). 5+0 võidutasandil oli 14 võitjat, võidud jagunesid Slovakkia (1), Sloveenia (1), Saksamaa (7), Taani (2), Tšehhi (1) ja Ungari (2) lotomängijate vahel. \r\n\r\nEnnustatav jackpot 25. detsembri loosimiseks on 68 miljonit eurot.\r\n\r\nÕnnitleme võitjaid!"
+    },
     {
       "id": "269a455c-5c38-4fee-b5ca-b3df1af1376f",
       "number": 1019,
